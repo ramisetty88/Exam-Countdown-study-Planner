@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f7fa;
+  margin: 0;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+input, button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+button {
+  background: #3498db;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+button:hover {
+  background: #2980b9;
+}
+.plan {
+  background: #ecf0f1;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+.flowchart {
+  border-left: 3px solid #3498db;
+  padding-left: 10px;
+  margin-top: 10px;
+}
+.delete-btn {
+  background: #e74c3c;
+  margin-top: 5px;
+}
+.delete-btn:hover {
+  background: #c0392b;
+}
